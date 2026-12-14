@@ -29,3 +29,5 @@ class_name = "WechatBridge"
 [[migrations]]
 tag = "wechat-v1"
 new_sqlite_classes = ["WechatBridge"]
+[vars]
+OUTBOX_TTL_MIN = "1440"
